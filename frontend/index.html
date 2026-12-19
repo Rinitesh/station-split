@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Station Split · Share a cab home from a late-night train</title>
+  <meta name="description" content="When fog delays trains into the night, Station Split groups passengers arriving around the same time and going the same way into shared cabs, and re-forms the groups when trains slip or someone drops out.">
+  <meta name="theme-color" content="#0b1b3a">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231d4ed8'/%3E%3Cpath d='M9 21V11a4 4 0 0 1 4-4h6a4 4 0 0 1 4 4v10' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3Cpath d='M9 16h14M12 25l2-3m6 3-2-3' stroke='white' stroke-width='2.4' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#" data-go="home" aria-label="Station Split home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span class="brand-name">Station Split</span>
+      </a>
+      <nav class="nav-links" id="nav-links" hidden>
+        <button class="nav-link active" data-go="ride">My ride</button>
+      </nav>
+      <div class="nav-user" id="nav-user" hidden></div>
+    </div>
+  </header>
+
+  <main id="app" class="container" aria-live="polite">
+    <div class="loading"><span class="spinner" aria-hidden="true"></span> Loading…</div>
+  </main>
+
+  <div id="toast" class="toast" role="status" hidden></div>
+
+  <footer class="footer container">
+    <div>Station Split · Built for WeMakeDevs × AWS Builder Center Winter Hacks</div>
+    <div class="footer-meta">Runs on AWS Lambda, Amazon DynamoDB and Amazon Cognito, deployed with AWS SAM.
+      Train times come from passengers. Fares are estimates. Station Split never books cabs or handles payments.</div>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
