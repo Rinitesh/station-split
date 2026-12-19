@@ -184,3 +184,10 @@ frontend/
   index.html, styles.css, app.js   the web app (no build step, no third-party code)
 deploy.sh              one-command deploy
 ```
+## Roadmap
+
+- **Live train status**: pull real-time arrival updates automatically once a suitable railway data source is integrated, reducing reliance on passenger reports.
+- **Stronger identity checks**: add optional DigiLocker / licensed KYC verification alongside the existing email-domain badges.
+- **Real-time updates**: move from 3-second polling to WebSockets (plus push notifications) for instant group changes and chat messages.
+- **Production email delivery**: switch Cognito verification emails to Amazon SES to lift the default ~50 emails/day limit.
+- **Wider coverage & routing**: expand beyond the initial 50 stations and 203 drop areas, and replace straight-line fare estimates with road-distance estimates.
