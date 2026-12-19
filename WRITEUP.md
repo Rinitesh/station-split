@@ -1,6 +1,6 @@
 # Station Split: nobody should leave a late train alone at 2 AM
 
-**Team:** Rinitesh Singh, Niaran Aind
+**Team Espada:** Rinitesh Singh (leader), Niaran Aind
 **Live app:** https://kxeq4ss5afby2urvcnvv4ipqne0hfvsc.lambda-url.ap-south-1.on.aws/
 **Code:** https://github.com/Rinitesh/station-split
 **Built for:** WeMakeDevs × AWS Builder Center, Winter Hacks 2026

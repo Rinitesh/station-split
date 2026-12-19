@@ -10,7 +10,7 @@ Station Split groups passengers **arriving at the same station around the same t
 nearby areas** into shared-cab groups of 2–4. When a train slips further or someone finds another
 ride, the groups **re-form automatically** so nobody is left alone.
 
-> Built for **WeMakeDevs × AWS Builder Center: Winter Hacks 2026**.
+> Built by **Team Espada** (Rinitesh Singh, Niaran Aind) for **WeMakeDevs × AWS Builder Center: Winter Hacks 2026**.
 
 **Live app:** https://kxeq4ss5afby2urvcnvv4ipqne0hfvsc.lambda-url.ap-south-1.on.aws/
 
