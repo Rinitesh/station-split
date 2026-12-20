@@ -227,10 +227,10 @@
     const v = S.view;
     if (!v) return;
     const nu = $("#nav-user");
-    if (v.user && !nu.dataset.ready) {
+    if (v.user && nu.dataset.ready !== v.user.name) {
       nu.innerHTML = `<span class="who"><span class="avatar">${initials(v.user.name)}</span><span>${esc(v.user.name)}</span></span>
         <button class="btn btn-quiet" data-action="signout">Sign out</button>`;
-      nu.dataset.ready = "1";
+      nu.dataset.ready = v.user.name;
     }
     renderRide(v, changed);
   }
@@ -751,6 +751,9 @@
     refresh();
     setInterval(() => { if (!document.hidden) refresh(); }, POLL_MS);
     document.addEventListener("visibilitychange", () => { if (!document.hidden) refresh(); });
+    // Signing in or out in another tab of the same browser profile replaces the shared login:
+    // reload so this tab never shows one person's name with another person's ride.
+    window.addEventListener("storage", (e) => { if (e.key === "ss.tokens") location.reload(); });
   }
   start();
 })();
